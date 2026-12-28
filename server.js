@@ -5,7 +5,7 @@ const { WebSocketServer } = require('ws');
 
 const PORTA = process.env.PORT || 3000;
 const MAX_JOGADORES = 100, MAX_BYTES = 4096, MAX_POR_SEGUNDO = 60;
-const PASTA = path.join(__dirname, 'public');
+const PASTA = path.join(__dirname, 'src/public');
 const TIPOS = { '.html': 'text/html; charset=utf-8', '.mp3': 'audio/mpeg', '.js': 'text/javascript; charset=utf-8' };
 
 // Só os arquivos que existem na pasta public podem ser baixados
